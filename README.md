@@ -30,9 +30,9 @@ The dataset is loaded using the corresponding dataset bundled with scikit-learn 
 
 ## 3. GitHub Repository Link
 
-**Replace this placeholder with your GitHub repository URL:**
+**GitHub Repository:**
 
-`https://github.com/MaheshBeduduru/ML-Assignment-2`
+[ML-Assignment-2 GitHub Repository](https://github.com/MaheshBeduduru/ML-Assignment-2)
 
 ## 4. Models Used and Evaluation Results
 
@@ -99,9 +99,9 @@ ML_Assignment_2/
 
 ## Streamlit App Link
 
-**Replace this placeholder after deployment:**
+**Live Streamlit App:**
 
-`https://ml-assignment-2-br5cdmrekos97umgdsdkf.streamlit.app/`
+[Open the Live Streamlit App](https://ml-assignment-2-br5cdmrekos97umgdsdkf.streamlit.app/)
 
 ## Reproducibility
 
