@@ -32,7 +32,7 @@ The dataset is loaded using the corresponding dataset bundled with scikit-learn 
 
 **Replace this placeholder with your GitHub repository URL:**
 
-`<GITHUB_REPOSITORY_LINK>`
+`https://github.com/MaheshBeduduru/ML-Assignment-2`
 
 ## 4. Models Used and Evaluation Results
 
@@ -101,7 +101,7 @@ ML_Assignment_2/
 
 **Replace this placeholder after deployment:**
 
-`<STREAMLIT_APP_LINK>`
+`https://ml-assignment-2-br5cdmrekos97umgdsdkf.streamlit.app/`
 
 ## Reproducibility
 
